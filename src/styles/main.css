@@ -12,9 +12,9 @@
   --outline: 2px solid var(--ink);
   --shadow: 4px 4px var(--ink);
   --small-shadow: 2px 2px var(--ink);
-  --heading: 'Arial Narrow', Arial, sans-serif;
-  --editorial: Georgia, serif;
-  --body: Arial, sans-serif;
+  --heading: sans-serif;
+  --editorial: serif;
+  --body: sans-serif;
 }
 
 * {
@@ -22,11 +22,12 @@
 }
 html {
   scroll-behavior: smooth;
+  background: #ffffff;
 }
 body {
   margin: 0;
   color: var(--ink);
-  background: var(--cream);
+  background: #ffffff;
   font: 400 15px/1.45 var(--body);
 }
 h1,
@@ -197,7 +198,7 @@ select {
 .primary:hover {
   background: var(--teal-dark);
 }
-.foundry-mark {
+.brand-mark {
   display: inline-grid;
   place-items: center;
   flex: none;
@@ -424,7 +425,7 @@ html {
   .masthead {
     padding-block: 9px;
   }
-  .header-bar .foundry-mark {
+  .header-bar .brand-mark {
     width: 34px;
     height: 34px;
     font-size: 30px;
@@ -455,7 +456,7 @@ html {
   .wordmark {
     margin-bottom: 8px;
   }
-  .wordmark .foundry-mark {
+  .wordmark .brand-mark {
     width: 32px;
     height: 32px;
     font-size: 30px;
@@ -564,7 +565,7 @@ html {
   justify-content: center;
   text-align: center;
   padding: 24px 16px;
-  .foundry-mark {
+  .brand-mark {
     width: 154px;
     height: 154px;
     font-size: 99px;
@@ -784,7 +785,7 @@ html {
     left: 18px;
     top: 18px;
   }
-  .foundry-mark {
+  .brand-mark {
     width: 120px;
     height: 120px;
     font-size: 87px;

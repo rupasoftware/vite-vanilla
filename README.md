@@ -50,9 +50,7 @@ Use `src/styles/main.css` para tokens, layout e componentes. Use `src/scripts/ma
 | `index.html` | Shell HTML da página única |
 | `src/scripts/` | JavaScript do template |
 | `src/styles/` | CSS do template |
-| `public/fonts/` | Fontes opcionais |
 | `public/img/` | Imagens opcionais |
-| `public/licenses/` | Licenças de terceiros |
 | `tests/` | Testes automatizados com Playwright |
 | `vite.config.js` | Configuração do Vite |
 | `playwright.config.js` | Configuração dos testes E2E |
@@ -91,6 +89,6 @@ npm run test:e2e
 
 ## Licença
 
-O código deste projeto é distribuído sob licença proprietária. Componentes de terceiros permanecem sob suas respectivas licenças, documentadas em `public/licenses/` quando aplicável.
+O código deste projeto é distribuído sob licença proprietária. Componentes de terceiros permanecem sob suas respectivas licenças, quando aplicável. O template atual usa apenas fontes genéricas do navegador.
 
 Consulte `CHANGELOG.md` e `ROADMAP.md` para acompanhar alterações e próximos passos.
